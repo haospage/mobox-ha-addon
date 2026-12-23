@@ -1,0 +1,28 @@
+name: "脉盒 MoBox（公网穿透 · 异地组网 · WOL）"
+version: "1.0.0"
+slug: "mobox"
+description: "免公网 IP 远程安全访问 Home Assistant 与局域网设备，支持免费 1M 网页穿透、10M/30M 升级、异地组网与远程开机 WOL。"
+url: "https://www.mobox.dev"
+arch:
+  - aarch64
+  - amd64
+startup: services
+boot: auto
+init: false
+host_network: true
+ingress: true
+ingress_port: 17890
+panel_title: "脉盒 MoBox"
+panel_icon: "mdi:lan-connect"
+webui: "http://[HOST]:[PORT:17890]"
+privileged:
+  - NET_ADMIN
+  - NET_RAW
+devices:
+  - /dev/net/tun
+options:
+  admin_password: ""
+  server_url: "https://api.mobox.dev"
+schema:
+  admin_password: "password?"
+  server_url: "url"
