@@ -1,7 +1,7 @@
 name: "脉盒 MoBox（公网穿透 · 异地组网 · WOL）"
-version: "1.0.1"
+version: "1.0.2"
 slug: "mobox"
-image: "ghcr.io/haospage/mobox-agent"
+image: "crpi-ew8jxcyrd5b5uc65.cn-hangzhou.personal.cr.aliyuncs.com/mobox-dev/mobox-agent"
 description: "免公网 IP 远程安全访问 Home Assistant 与局域网设备，支持免费 1M 网页穿透、10M/30M 升级、异地组网与远程开机 WOL。"
 url: "https://www.mobox.dev"
 arch:

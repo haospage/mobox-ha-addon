@@ -7,7 +7,7 @@
 
 - 官方网站与完整下载引导：<https://www.mobox.dev/software>
 - 公开安装包与校验值：[Releases](https://github.com/haospage/mobox-ha-addon/releases)
-- Docker 多架构镜像：`ghcr.io/haospage/mobox-agent:latest`（`amd64` / `arm64`）
+- Docker 多架构镜像（国内直连）：`crpi-ew8jxcyrd5b5uc65.cn-hangzhou.personal.cr.aliyuncs.com/mobox-dev/mobox-agent:latest`（海外备用：`ghcr.io/haospage/mobox-agent:latest`）
 
 ---
 
@@ -50,7 +50,7 @@ docker run -d \
   --device /dev/net/tun:/dev/net/tun \
   -e MOBOX_PASSWORD=mobox1234 \
   -v $(pwd)/mobox-data:/data \
-  ghcr.io/haospage/mobox-agent:latest
+  crpi-ew8jxcyrd5b5uc65.cn-hangzhou.personal.cr.aliyuncs.com/mobox-dev/mobox-agent:latest
 ```
 
 ### 自备 OpenWrt 软路由 / 硬路由（不占用 80 端口）
