@@ -12,10 +12,10 @@ boot: auto
 init: false
 host_network: true
 ingress: true
-ingress_port: 17890
+ingress_port: 17895
 panel_title: "脉盒 MoBox"
 panel_icon: "mdi:lan-connect"
-webui: "http://[HOST]:[PORT:17890]"
+webui: "http://[HOST]:[PORT:17895]"
 privileged:
   - NET_ADMIN
   - NET_RAW
