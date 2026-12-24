@@ -1,4 +1,4 @@
-# 脉盒 MoBox · Home Assistant Add-on
+# 脉盒 MoBox · Home Assistant App（原 Add-on）
 
 一键为 Home Assistant OS / Supervised 提供免公网 IP 加密远程访问（HTTPS 公网穿透）、多地异地组网与局域网远程开机 WOL。
 

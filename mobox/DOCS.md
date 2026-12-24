@@ -1,4 +1,4 @@
-# 脉盒 MoBox · Home Assistant 加载项使用说明
+# 脉盒 MoBox · Home Assistant 应用（App）使用说明
 
 安装并启动后，点击 Home Assistant 左侧边栏的 **「脉盒 MoBox」**（支持 Ingress 原生内嵌，免输端口、免二次登录），或直接访问 `http://homeassistant.local:17890`。
 
