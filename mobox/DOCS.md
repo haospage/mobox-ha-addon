@@ -6,18 +6,18 @@
 
 1. 打开左侧边栏 **「脉盒 MoBox」** → 在「总览」输入常用邮箱完成验证码绑定（绑定即送永久免费 1 Mbps 网页穿透）。
 2. 切到 **「公网穿透」**，点击顶部的 **「一键填入 HA」**（自动填入 `http://127.0.0.1:8123`），填一个喜欢的域名前缀（如 `myhome`），点击 **「保存并发布应用」**。
-3. 在 Home Assistant 的 `configuration.yaml` 中添加以下 6 行反向代理信任配置，然后重启 Home Assistant 即可外网直连：
+3. 在 Home Assistant 界面开启反向代理信任（**HA 2026.8+ 无需编辑 YAML**）：
+   - 进入 **设置 → 系统 → 网络 → HTTP 服务器**（Settings → System → Network → HTTP server）
+   - 开启 **信任 X-Forwarded-For**（Trust X-Forwarded-For）
+   - 在 **受信任的代理**（Trusted proxies）中添加以下地址，保存并按提示重启即可外网直连：
 
-```yaml
-http:
-  use_x_forwarded_for: true
-  trusted_proxies:
-    - 127.0.0.1
-    - ::1
-    - 172.30.32.0/23
+```text
+127.0.0.1
+::1
+172.30.32.0/23
 ```
 
-> 提示：在「公网穿透」页面可以直接点击 **「复制反代配置」** 一键复制上方 YAML。
+> 兼容提示：若仍在使用 Home Assistant 2026.7 或更早版本，则需在 `configuration.yaml` 的 `http:` 下添加 `use_x_forwarded_for: true` 与上述 `trusted_proxies` 并重启。
 
 ## 进阶能力
 
