@@ -1,6 +1,6 @@
 # 脉盒 MoBox · Home Assistant 应用仓库 & 软件版发布页
 
-[![Open your Home Assistant instance and show the add add-on repository dialog with a specific repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fhaospage%2Fmobox-ha-addon)
+[![Open your Home Assistant instance and show the add add-on repository dialog with a specific repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgit.haos.page%2Fhaospage%2Fmobox-ha-addon)
 
 **脉盒 MoBox** 提供免公网 IP 加密远程访问（HTTPS 内网穿透）、多地异地组网与局域网远程开机 WOL。  
 无需购买实体盒子，在 Home Assistant / Docker / OpenWrt / Linux 上 1 分钟即可接入，**绑定邮箱即享永久免费 1 Mbps 网页穿透**。
@@ -20,7 +20,7 @@
 1. 打开 Home Assistant：**设置 → 应用 → 安装应用（应用商店）**（旧版为 `加载项 → 加载项商店`）
 2. 点击右上角 **⋮ → 仓库**，粘贴下方地址并添加：
    ```text
-   https://github.com/haospage/mobox-ha-addon
+   https://git.haos.page/haospage/mobox-ha-addon
    ```
 3. 找到 **「脉盒 MoBox（公网穿透 · 异地组网 · WOL）」** → 点击 **安装** → **启动**。
 4. 点击左侧边栏 **「脉盒 MoBox」**（支持 Ingress 免登打开）→ 绑定邮箱 → 在「公网穿透」点击 **「一键填入 HA」** 发布。

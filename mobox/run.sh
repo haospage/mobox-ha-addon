@@ -33,7 +33,7 @@ if [ ! -f "${CONFIG_DIR}/tunnel.json" ] || [ ! -f "${CONFIG_DIR}/mesh.json" ]; t
     --config-dir "${CONFIG_DIR}" \
     --runtime-dir "${RUNTIME_DIR}" \
     --server "${SERVER_URL}" \
-    --listen "0.0.0.0:17890" \
+    --listen "0.0.0.0:17895" \
     --allowed-hosts "homeassistant.local,homeassistant,mobox.local,mobox.lan,mobox,localhost" \
     --password-file "${PW_FILE}"
   rm -f "${PW_FILE}"
@@ -42,5 +42,5 @@ fi
 exec /usr/bin/mobox-agent \
   --config-dir "${CONFIG_DIR}" \
   --runtime-dir "${RUNTIME_DIR}" \
-  --listen "0.0.0.0:17890" \
+  --listen "0.0.0.0:17895" \
   --allowed-hosts "homeassistant.local,homeassistant,mobox.local,mobox.lan,mobox,localhost"
